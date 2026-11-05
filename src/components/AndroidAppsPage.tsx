@@ -274,13 +274,24 @@ export const AndroidAppsPage: React.FC<AndroidAppsPageProps> = ({ onBackToHome }
               Found a bug or have ideas for alarm customization? Email us directly or post in the Google Group.
             </p>
           </div>
-          <a
-            href="mailto:developer@masalma.com?subject=Athan%20Alarm%20Closed%20Test%20Feedback"
-            className="inline-flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-xl transition-colors whitespace-nowrap"
-          >
-            <Mail className="w-3.5 h-3.5" />
-            <span>Email Feedback</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="./AthanAlarmPrivacy.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-xl transition-colors whitespace-nowrap"
+            >
+              <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
+              <span>Privacy Policy</span>
+            </a>
+            <a
+              href="mailto:developer@masalma.com?subject=Athan%20Alarm%20Closed%20Test%20Feedback"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-xl transition-colors whitespace-nowrap"
+            >
+              <Mail className="w-3.5 h-3.5" />
+              <span>Email Feedback</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
