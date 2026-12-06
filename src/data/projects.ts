@@ -11,6 +11,7 @@ export interface ProjectItem {
   isDownload?: boolean;
   hasPreview?: boolean;
   previewUrl?: string;
+  isAndroid?: boolean;
   status: string;
   year: string;
   iconName: string;
@@ -59,6 +60,28 @@ export const PROJECTS: ProjectItem[] = [
     ],
     url: 'https://github.com/jmasalma/AthanAlarm2',
     isExternal: true,
+    isAndroid: true,
+    hasPreview: false,
+    status: 'Closed Beta',
+    year: '2026',
+    iconName: 'Smartphone'
+  },
+  {
+    id: 'is-it-halal-android',
+    title: 'IsItHalal for Android',
+    category: 'islamic',
+    categoryLabel: 'Islamic Suite',
+    type: 'Android Native Application',
+    description: '100% offline food ingredient & barcode scanner for Android. Currently in closed beta testing on Google Play with open-source development on GitHub.',
+    highlights: [
+      'Google Play Closed Testing program access',
+      'On-device OCR ingredient & E-number detection',
+      'Open-source repository at github.com/jmasalma/IsItHalal',
+      '100% offline with zero cloud uploads or tracking'
+    ],
+    url: 'https://github.com/jmasalma/IsItHalal',
+    isExternal: true,
+    isAndroid: true,
     hasPreview: false,
     status: 'Closed Beta',
     year: '2026',

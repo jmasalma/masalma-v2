@@ -60,7 +60,7 @@ export const SimpleHome: React.FC<SimpleHomeProps> = ({
                 Android Applications
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
-                <strong>Athan Alarm</strong> is currently in closed test mode on Google Play. Join our testers Google Group to get testing access.
+                <strong>Athan Alarm</strong> and <strong>IsItHalal</strong> are currently in closed test mode on Google Play. Join our testers Google Group to get testing access.
               </p>
             </div>
 
@@ -69,7 +69,7 @@ export const SimpleHome: React.FC<SimpleHomeProps> = ({
                 onClick={onNavigateToAndroid}
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 cursor-pointer"
               >
-                <span>Tester Instructions & Links</span>
+                <span>View Android Apps &amp; Testing</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
             </div>
