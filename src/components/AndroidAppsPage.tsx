@@ -28,8 +28,8 @@ export const AndroidAppsPage: React.FC<AndroidAppsPageProps> = ({ onBackToHome }
   const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.masalma.athanalarm';
   const webTestingUrl = 'https://play.google.com/apps/testing/com.masalma.athanalarm';
   const githubRepoUrl = 'https://github.com/jmasalma/AthanAlarm2';
-  const isItHalalPlayStoreUrl = 'https://play.google.com/store/apps/details?id=com.jmasalma.isithalal';
-  const isItHalalWebTestingUrl = 'https://play.google.com/apps/testing/com.jmasalma.isithalal';
+  const isItHalalPlayStoreUrl = 'https://play.google.com/store/apps/details?id=com.masalma.isithalal';
+  const isItHalalWebTestingUrl = 'https://play.google.com/apps/testing/com.masalma.isithalal';
   const isItHalalGithubUrl = 'https://github.com/jmasalma/IsItHalal';
 
   const handleCopy = (text: string, id: string) => {
@@ -297,7 +297,7 @@ export const AndroidAppsPage: React.FC<AndroidAppsPageProps> = ({ onBackToHome }
                   </span>
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-1">
-                  Package: com.jmasalma.isithalal
+                  Package: com.masalma.isithalal
                 </div>
               </div>
             </div>
