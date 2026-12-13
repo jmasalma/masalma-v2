@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - IsItKeto</title>
+    <meta name="description" content="Privacy Policy for IsItKeto Android mobile application. On-device scanning with optional user-configured Google Gemini AI vision.">
+    <style>
+        :root {
+            --primary: #0A2E26;
+            --primary-light: #164E41;
+            --accent: #C5A059;
+            --text-main: #1F2937;
+            --text-muted: #4B5563;
+            --bg-light: #F9FAFB;
+            --card-bg: #FFFFFF;
+            --border: #E5E7EB;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 48px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+        }
+
+        .header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: #FFFFFF;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .dates {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 20px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 16px;
+            color: var(--primary-light);
+            margin-top: 18px;
+            margin-bottom: 6px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-main);
+        }
+
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+            color: var(--text-main);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #111827;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.92em;
+        }
+
+        .highlight-box {
+            background-color: rgba(10, 46, 38, 0.04);
+            border-left: 4px solid var(--accent);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 24px 0;
+        }
+
+        .highlight-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 14px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        a {
+            color: var(--primary-light);
+            text-decoration: underline;
+        }
+
+        a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px;
+            }
+            .container {
+                padding: 24px 20px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <span class="badge">Official Policy</span>
+        <h1>Privacy Policy for IsItKeto</h1>
+        <div class="dates">
+            <strong>Package:</strong> com.masalma.isitketo<br>
+            <strong>Effective Date:</strong> December 13, 2026 | <strong>Last Updated:</strong> December 13, 2026
+        </div>
+    </div>
+
+    <p>IsItKeto ("we," "our," or "us") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how information is handled when you use the <strong>IsItKeto</strong> Android mobile application (the "App").</p>
+
+    <div class="highlight-box">
+        <p><strong>Summary:</strong> IsItKeto operates with <strong>no developer backend servers, no user accounts, and no ads or analytics</strong>. Food label and whole-food scanning can run <strong>100% offline on your device</strong> using Google ML Kit and a bundled food catalog, or optionally send compressed photos directly from your device to <strong>Google's Gemini API</strong> using your own configured API key. Your pantry, meal plans, and preferences stay locally on your device.</p>
+    </div>
+
+    <h2>1. Information We Process &amp; Store</h2>
+
+    <h3>A. Camera &amp; Selected Food Photos</h3>
+    <ul>
+        <li><strong>On-Device Vision Mode (Offline):</strong> When running in On-Device mode (or when no Gemini API key is configured), IsItKeto processes photos locally using on-device Google ML Kit text recognition and image labeling alongside a bundled whole-foods keto database. No photos or extracted text leave your device.</li>
+        <li><strong>Optional Cloud AI Vision Mode (Google Gemini API):</strong> If you configure a Google AI Studio Gemini API key and choose Cloud AI / Auto analysis (after acknowledging the in-app disclosure), selected photos are compressed on-device and sent <strong>directly from your device to Google's Gemini API</strong> (<code>generativelanguage.googleapis.com</code>), along with any optional text note you enter, solely to parse nutrition facts, sweeteners, red-flag ingredients, and keto verdicts.</li>
+        <li><strong>Transient Photo Handling:</strong> Captured or selected images are discarded immediately after analysis and are <strong>not</strong> stored persistently on-device or collected on any developer-operated server.</li>
+        <li><strong>Gallery Alternative:</strong> You can attach existing photos via Android's System Photo Picker without granting camera access.</li>
+    </ul>
+
+    <h3>B. Pantry, Scan History &amp; Local Preferences</h3>
+    <ul>
+        <li><strong>On-Device Room Database &amp; DataStore:</strong> Your saved pantry staples, nutrition scan results, custom keto bowl/meal calculations, daily net-carb targets, and engine/model preferences are stored locally on your device.</li>
+        <li><strong>Encrypted API Key Storage:</strong> If you enter your own Gemini API key in Settings, it is encrypted on-device using the <strong>Android Keystore</strong> before being saved in local app preferences and is only sent in requests directly to Google's Gemini API.</li>
+    </ul>
+
+    <h2>2. Information We DO NOT Collect or Share</h2>
+    <ul>
+        <li><strong>No Personal Identifiable Information (PII):</strong> We do not collect names, email addresses, phone numbers, contact lists, location data, financial details, or advertising/device identifiers.</li>
+        <li><strong>No Account Required:</strong> You do not need to register or sign in to use IsItKeto.</li>
+        <li><strong>No Third-Party Analytics or Ads:</strong> We do not integrate advertising networks, behavioral trackers, crash telemetry SDKs, or marketing beacons.</li>
+        <li><strong>No Developer Servers or Data Selling:</strong> We operate no external servers that receive your photos, food logs, or keys, and we never sell, rent, or trade user data.</li>
+    </ul>
+
+    <h2>3. Third-Party Services (Optional Cloud AI Mode)</h2>
+    <p>When you opt to use Cloud Gemini AI analysis with your own API key, your compressed food images and prompts are transmitted directly to Google LLC's Gemini API and are subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms of Service</a>. You can switch to <strong>On-Device</strong> mode in Settings at any time so all scans remain completely offline.</p>
+
+    <h2>4. Android Device Permissions</h2>
+    <p>IsItKeto requests only the permissions required for its core functionality:</p>
+    <ul>
+        <li><code>CAMERA</code> (optional; requested only when you tap to take a photo): Used solely to capture photos of nutrition labels, ingredient lists, or whole foods for analysis.</li>
+        <li><code>INTERNET</code>: Used solely when you enable/use optional Google Gemini API analysis to communicate directly with Google's Gemini endpoint.</li>
+        <li><strong>System Photo Picker:</strong> Uses Android's built-in photo selector for gallery images without requiring broad media or external storage permissions.</li>
+    </ul>
+    <p>You can review or revoke camera permission at any time in your Android system settings.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>IsItKeto does not knowingly collect personal information from children or any other users. The App complies with COPPA and GDPR data-minimization principles.</p>
+
+    <h2>6. Data Security &amp; Deletion</h2>
+    <p>All pantry entries, scan history, preferences, and Android Keystore-encrypted API keys remain in your app's private local storage protected by Android sandboxing. You can clear scan history, remove your stored API key in Settings, or delete all local app data at any time by clearing storage or uninstalling the App.</p>
+
+    <h2>7. Informational Disclaimer</h2>
+    <p>Nutrition estimates, net carbohydrate calculations, and keto verdicts generated by IsItKeto are informational aids only and do not constitute medical or dietary advice. Always verify against actual product packaging.</p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any revisions will be published on this page with an updated "Last Updated" date.</p>
+
+    <h2>9. Contact Information</h2>
+    <p>If you have any questions or feedback regarding this Privacy Policy, please contact us at:</p>
+    <ul>
+        <li><strong>Developer:</strong> J. Masalma</li>
+        <li><strong>Email:</strong> <a href="mailto:developer@masalma.com">developer@masalma.com</a></li>
+        <li><strong>Website:</strong> <a href="https://masalma.com" target="_blank" rel="noopener">https://masalma.com</a></li>
+        <li><strong>Repository:</strong> <a href="https://github.com/jmasalma/IsItKeto" target="_blank" rel="noopener">https://github.com/jmasalma/IsItKeto</a></li>
+    </ul>
+
+    <div class="footer">
+        &copy; 2026 IsItKeto. All rights reserved.
+    </div>
+</div>
+
+</body>
+</html>
